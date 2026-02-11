@@ -1,0 +1,69 @@
+research_task:
+  description: >
+    Conduct comprehensive market research on the company at domain: {company_domain}
+    
+    IMPORTANT: Use the search tool ONLY ONCE with a comprehensive query that covers:
+    1. Company Overview - founding date, headquarters, leadership, company size
+    2. Products and Services - main offerings, features, pricing models
+    3. Target Market - customer segments, industries served, geographic presence
+    4. Recent News - latest developments, product launches, partnerships, acquisitions
+    5. Competitors - main competitors and competitive positioning
+    
+    Craft ONE detailed search query like: "{company_domain} company overview products services 
+    target market recent news competitors analysis 2026"
+    
+    Use the web search tool strategically with a single comprehensive query.
+    The current year is 2026.
+  
+  expected_output: >
+    A comprehensive research document with the following sections:
+    - Company Overview (300-400 words)
+    - Products/Services Analysis (300-400 words)
+    - Target Market & Customer Base (200-300 words)
+    - Recent News & Developments (200-300 words)
+    - Competitive Landscape (200-300 words)
+    
+    Each section should be well-researched with specific facts, figures, and insights.
+  
+  agent: researcher
+
+analysis_task:
+  description: >
+    Analyze the research data gathered by the researcher and create a strategic market research 
+    report for {company_domain}.
+    
+    Your analysis should include:
+    1. Executive Summary - A concise overview of key findings and strategic implications (150-200 words)
+    2. SWOT Analysis - Detailed analysis of Strengths, Weaknesses, Opportunities, and Threats
+    3. Strategic Recommendations - 3-5 actionable recommendations with clear rationale
+    
+    Base your analysis on the research findings and provide specific, data-driven insights.
+  
+  expected_output: >
+    A strategic analysis report in Markdown format containing:
+    
+    # Market Research Report: {company_domain}
+    
+    ## Executive Summary
+    [150-200 words summarizing key findings and strategic implications]
+    
+    ## SWOT Analysis
+    ### Strengths
+    [List and explain key strengths]
+    
+    ### Weaknesses
+    [List and explain key weaknesses]
+    
+    ### Opportunities
+    [List and explain market opportunities]
+    
+    ### Threats
+    [List and explain competitive threats]
+    
+    ## Strategic Recommendations
+    [3-5 specific, actionable recommendations with clear rationale]
+    
+    The report should be professional, well-structured, and provide actionable insights.
+  
+  agent: analyst
+  output_file: output/market_research_report.md
